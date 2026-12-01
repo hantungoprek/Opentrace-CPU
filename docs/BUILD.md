@@ -50,3 +50,12 @@ Presets are defined in `CMakePresets.json`:
   ```powershell
   .\src\packaging\windows\package_windows.ps1
   ```
+
+## Automated CI/CD (GitHub Actions)
+
+The workflow [`.github/workflows/build-and-package.yml`](../.github/workflows/build-and-package.yml) automatically builds, runs all 8 CTest suites, and uploads executable artifacts for:
+- `cpu-benchmark-macos-universal` (`.zip` containing `cpu_benchmark_gui.app` + `cpu_benchmark_cli`)
+- `cpu-benchmark-linux-x64` (`.deb` package + `cpu_benchmark_gui` & `cpu_benchmark_cli` binaries)
+- `cpu-benchmark-windows-x64` (`cpu_benchmark_gui.exe` + `cpu_benchmark_cli.exe` with Qt6 runtime DLLs via `windeployqt`)
+
+Pushing a tag matching `v*` (e.g., `v1.0.0`) also publishes all packaged artifacts to GitHub Releases.
