@@ -1,0 +1,37 @@
+2026-11-24 08:46:59,096 - aqt.helper - DEBUG - helper 140704264288768 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_653/Updates.xml.sha256
+2026-11-24 08:47:02,016 - aqt.helper - DEBUG - helper 140704264288768 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_653_wasm_singlethread/Updates.xml.sha256
+2026-11-24 08:47:05,158 - aqt.helper - DEBUG - helper 140704264288768 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_653_wasm_multithread/Updates.xml.sha256
+2026-11-24 08:47:16,936 - aqt.helper - DEBUG - helper 140704264288768 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_653/Updates.xml.sha256
+2026-11-24 08:47:26,084 - aqt.main - INFO - installer 140704264288768 aqtinstall(aqt) v3.3.0 on Python 3.15.0 [CPython Clang 21.0.0 (clang-2100.1.1.101)]
+2026-11-24 08:47:26,085 - aqt.helper - DEBUG - helper 140704264288768 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_653/Updates.xml.sha256
+2026-11-24 08:47:30,038 - aqt.helper - DEBUG - helper 140704264288768 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_653/qt.qt6.653.clang_64/6.5.3-0-202309260341qtsvg-MacOS-MacOS_12-Clang-MacOS-MacOS_12-X86_64-ARM64.7z.sha256
+2026-11-24 08:47:30,038 - aqt.helper - DEBUG - helper 140704264288768 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_653/qt.qt6.653.clang_64/6.5.3-0-202309260341qtdeclarative-MacOS-MacOS_12-Clang-MacOS-MacOS_12-X86_64-ARM64.7z.sha256
+2026-11-24 08:47:30,038 - aqt.helper - DEBUG - helper 140704264288768 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_653/qt.qt6.653.clang_64/6.5.3-0-202309260341qtbase-MacOS-MacOS_12-Clang-MacOS-MacOS_12-X86_64-ARM64.7z.sha256
+2026-11-24 08:47:30,047 - aqt.helper - DEBUG - helper 140704264288768 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_653/qt.qt6.653.clang_64/6.5.3-0-202309260341qttools-MacOS-MacOS_12-Clang-MacOS-MacOS_12-X86_64-ARM64.7z.sha256
+2026-11-24 08:47:31,475 - aqt.helper - INFO - helper 140704264288768 Downloading qtsvg...
+2026-11-24 08:47:31,475 - aqt.helper - INFO - helper 140704264288768 Downloading qtdeclarative...
+2026-11-24 08:47:31,476 - aqt.helper - INFO - helper 140704264288768 Downloading qtbase...
+2026-11-24 08:47:31,475 - aqt.installer - DEBUG - installer 140704264288768 Download URL: https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_653/qt.qt6.653.clang_64/6.5.3-0-202309260341qtsvg-MacOS-MacOS_12-Clang-MacOS-MacOS_12-X86_64-ARM64.7z
+2026-11-24 08:47:31,475 - aqt.installer - DEBUG - installer 140704264288768 Download URL: https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_653/qt.qt6.653.clang_64/6.5.3-0-202309260341qtdeclarative-MacOS-MacOS_12-Clang-MacOS-MacOS_12-X86_64-ARM64.7z
+2026-11-24 08:47:31,477 - aqt.installer - DEBUG - installer 140704264288768 Download URL: https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_653/qt.qt6.653.clang_64/6.5.3-0-202309260341qtbase-MacOS-MacOS_12-Clang-MacOS-MacOS_12-X86_64-ARM64.7z
+2026-11-24 08:47:31,481 - aqt.helper - INFO - helper 140704264288768 Downloading qttools...
+2026-11-24 08:47:31,482 - aqt.installer - DEBUG - installer 140704264288768 Download URL: https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_653/qt.qt6.653.clang_64/6.5.3-0-202309260341qttools-MacOS-MacOS_12-Clang-MacOS-MacOS_12-X86_64-ARM64.7z
+2026-11-24 08:47:32,811 - aqt.helper - DEBUG - helper 140704264288768 Asked to redirect(302) to: https://mirror.aarnet.edu.au/pub/qtproject/online/qtsdkrepository/mac_x64/desktop/qt6_653/qt.qt6.653.clang_64/6.5.3-0-202309260341qtbase-MacOS-MacOS_12-Clang-MacOS-MacOS_12-X86_64-ARM64.7z
+2026-11-24 08:47:32,811 - aqt.helper - DEBUG - helper 140704264288768 Asked to redirect(302) to: https://mirror.aarnet.edu.au/pub/qtproject/online/qtsdkrepository/mac_x64/desktop/qt6_653/qt.qt6.653.clang_64/6.5.3-0-202309260341qtdeclarative-MacOS-MacOS_12-Clang-MacOS-MacOS_12-X86_64-ARM64.7z
+2026-11-24 08:47:32,811 - aqt.helper - INFO - helper 140704264288768 Redirected: mirror.aarnet.edu.au
+2026-11-24 08:47:32,811 - aqt.helper - INFO - helper 140704264288768 Redirected: mirror.aarnet.edu.au
+2026-11-24 08:47:32,824 - aqt.helper - DEBUG - helper 140704264288768 Asked to redirect(302) to: https://mirror.aarnet.edu.au/pub/qtproject/online/qtsdkrepository/mac_x64/desktop/qt6_653/qt.qt6.653.clang_64/6.5.3-0-202309260341qttools-MacOS-MacOS_12-Clang-MacOS-MacOS_12-X86_64-ARM64.7z
+2026-11-24 08:47:32,824 - aqt.helper - INFO - helper 140704264288768 Redirected: mirror.aarnet.edu.au
+2026-11-24 08:47:33,289 - aqt.helper - DEBUG - helper 140704264288768 Asked to redirect(302) to: https://mirror.aarnet.edu.au/pub/qtproject/online/qtsdkrepository/mac_x64/desktop/qt6_653/qt.qt6.653.clang_64/6.5.3-0-202309260341qtsvg-MacOS-MacOS_12-Clang-MacOS-MacOS_12-X86_64-ARM64.7z
+2026-11-24 08:47:33,289 - aqt.helper - INFO - helper 140704264288768 Redirected: mirror.aarnet.edu.au
+2026-11-24 08:47:35,511 - aqt.installer - INFO - installer 140704264288768 Finished installation of qtsvg-MacOS-MacOS_12-Clang-MacOS-MacOS_12-X86_64-ARM64.7z in 5.47695157
+2026-11-24 08:47:35,530 - aqt.helper - DEBUG - helper 140704264288768 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_653/qt.qt6.653.clang_64/6.5.3-0-202309260341qttranslations-MacOS-MacOS_12-Clang-MacOS-MacOS_12-X86_64-ARM64.7z.sha256
+2026-11-24 08:47:41,143 - aqt.helper - INFO - helper 140704264288768 Downloading qttranslations...
+2026-11-24 08:47:41,143 - aqt.installer - DEBUG - installer 140704264288768 Download URL: https://download.qt.io/online/qtsdkrepository/mac_x64/desktop/qt6_653/qt.qt6.653.clang_64/6.5.3-0-202309260341qttranslations-MacOS-MacOS_12-Clang-MacOS-MacOS_12-X86_64-ARM64.7z
+2026-11-24 08:47:43,487 - aqt.helper - DEBUG - helper 140704264288768 Asked to redirect(302) to: https://mirror.aarnet.edu.au/pub/qtproject/online/qtsdkrepository/mac_x64/desktop/qt6_653/qt.qt6.653.clang_64/6.5.3-0-202309260341qttranslations-MacOS-MacOS_12-Clang-MacOS-MacOS_12-X86_64-ARM64.7z
+2026-11-24 08:47:43,487 - aqt.helper - INFO - helper 140704264288768 Redirected: mirror.aarnet.edu.au
+2026-11-24 08:47:47,477 - aqt.installer - INFO - installer 140704264288768 Finished installation of qttranslations-MacOS-MacOS_12-Clang-MacOS-MacOS_12-X86_64-ARM64.7z in 11.95071715
+2026-11-24 08:48:10,548 - aqt.installer - INFO - installer 140704264288768 Finished installation of qtbase-MacOS-MacOS_12-Clang-MacOS-MacOS_12-X86_64-ARM64.7z in 40.51443998
+2026-11-24 08:48:49,670 - aqt.installer - INFO - installer 140704264288768 Finished installation of qttools-MacOS-MacOS_12-Clang-MacOS-MacOS_12-X86_64-ARM64.7z in 79.63017070
+2026-11-24 08:48:49,697 - aqt.installer - WARNING - installer 140704264288768 Caught ArchiveDownloadError, terminating installer workers
+2026-11-24 08:48:49,713 - aqt.main - ERROR - installer 140704264288768 Download of 6.5.3-0-202309260341qtdeclarative-MacOS-MacOS_12-Clang-MacOS-MacOS_12-X86_64-ARM64.7z has error: ('Connection broken: IncompleteRead(20069864 bytes read, 43421946 more expected)', IncompleteRead(20069864 bytes read, 43421946 more expected))
