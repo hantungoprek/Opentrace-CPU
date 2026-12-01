@@ -1,0 +1,9 @@
+TestSystemInfo 11 0.0655781
+TestBenchmarkCore 10 0.384455
+TestSieve 8 0.341185
+TestMatrix 8 0.333503
+TestSHA256 8 0.338688
+TestScheduler 6 2.11092
+TestUI 2 0.669064
+TestMonitoringAndStorage 1 0.865107
+---

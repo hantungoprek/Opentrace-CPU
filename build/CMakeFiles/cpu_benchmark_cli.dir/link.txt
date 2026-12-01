@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cpu_benchmark_cli.dir/src/app/main.cpp.o -o cpu_benchmark_cli  libcpu_benchmark_core.a

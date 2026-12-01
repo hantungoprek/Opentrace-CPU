@@ -1,0 +1,195 @@
+Start testing: Nov 26 17:00 WIB
+----------------------------------------------------------
+1/8 Testing: TestSystemInfo
+1/8 Test: TestSystemInfo
+Command: "/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU AI/build/test_system_info"
+Directory: /Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU AI/build
+"TestSystemInfo" start time: Nov 26 17:00 WIB
+Output:
+----------------------------------------------------------
+=== Unit Tests: System Information (Phase 0) ===
+[Test] Running test_os_info...
+  Passed: OS=macOS 13.7.8 (x86_64)
+[Test] Running test_cpu_info...
+  Passed: CPU=Intel(R) Core(TM) i7-7820HQ CPU @ 2.90GHz, logical=8, physical=4
+[Test] Running test_memory_info...
+  Passed: Total RAM=16.0 GB (17179869184 bytes)
+[Test] Running test_cpu_features...
+  Passed: Features=SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, AVX, AVX2, AES-NI
+All System Information tests PASSED.
+<end of output>
+Test time =   0.72 sec
+----------------------------------------------------------
+Test Passed.
+"TestSystemInfo" end time: Nov 26 17:00 WIB
+"TestSystemInfo" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/8 Testing: TestBenchmarkCore
+2/8 Test: TestBenchmarkCore
+Command: "/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU AI/build/test_benchmark_core"
+Directory: /Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU AI/build
+"TestBenchmarkCore" start time: Nov 26 17:00 WIB
+Output:
+----------------------------------------------------------
+=== Unit Tests: Benchmark Core (Phase 1) ===
+[Test] Running test_benchmark_timer...
+  Passed: BenchmarkTimer functions accurately with steady_clock.
+[Test] Running test_cancellation_token...
+  Passed: CancellationToken atomic state changes verified.
+[Test] Running test_result_median_calculation...
+  Passed: Median, min, and max calculations correct.
+[Test] Running test_worker_manager_single_thread...
+  Passed: Single-thread execution succeeded (score: 1.85977e+06 ops).
+[Test] Running test_worker_manager_multi_thread...
+  Passed: Multi-thread execution (4 workers) succeeded (total: 6.10038e+06 ops).
+[Test] Running test_worker_manager_cancellation...
+  Passed: Cancellation successfully aborted execution safely.
+[Test] Running test_worker_manager_validation_failure...
+  Passed: Validation failure correctly detected and marked.
+All Benchmark Core tests PASSED.
+<end of output>
+Test time =   3.84 sec
+----------------------------------------------------------
+Test Passed.
+"TestBenchmarkCore" end time: Nov 26 17:00 WIB
+"TestBenchmarkCore" time elapsed: 00:00:03
+----------------------------------------------------------
+
+3/8 Testing: TestSieve
+3/8 Test: TestSieve
+Command: "/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU AI/build/test_sieve"
+Directory: /Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU AI/build
+"TestSieve" start time: Nov 26 17:00 WIB
+Output:
+----------------------------------------------------------
+=== Unit Tests: Sieve of Eratosthenes (Phase 2) ===
+[Test] Running test_sieve_known_limits...
+  Passed: All known prime counts matched perfectly.
+[Test] Running test_sieve_execution (small limit for test speed)...
+  Passed: Sieve single-core throughput: 294.316 iterations/s
+  Passed: Sieve multi-core throughput: 603.54 iterations/s
+All Sieve tests PASSED.
+<end of output>
+Test time =   2.73 sec
+----------------------------------------------------------
+Test Passed.
+"TestSieve" end time: Nov 26 17:00 WIB
+"TestSieve" time elapsed: 00:00:02
+----------------------------------------------------------
+
+4/8 Testing: TestMatrix
+4/8 Test: TestMatrix
+Command: "/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU AI/build/test_matrix"
+Directory: /Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU AI/build
+"TestMatrix" start time: Nov 26 17:00 WIB
+Output:
+----------------------------------------------------------
+=== Unit Tests: Matrix Multiplication FP64 (Phase 2) ===
+[Test] Running test_matrix_manual_2x2...
+  Passed: 2x2 matrix multiplication and checksum verified.
+[Test] Running test_matrix_deterministic_generation...
+  Passed: Deterministic matrix generation verified.
+[Test] Running test_matrix_execution...
+  Passed: Matrix single-core: 4.8919 GFLOPS
+  Passed: Matrix multi-core: 9.97468 GFLOPS
+All Matrix tests PASSED.
+<end of output>
+Test time =   2.67 sec
+----------------------------------------------------------
+Test Passed.
+"TestMatrix" end time: Nov 26 17:00 WIB
+"TestMatrix" time elapsed: 00:00:02
+----------------------------------------------------------
+
+5/8 Testing: TestSHA256
+5/8 Test: TestSHA256
+Command: "/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU AI/build/test_sha256"
+Directory: /Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU AI/build
+"TestSHA256" start time: Nov 26 17:00 WIB
+Output:
+----------------------------------------------------------
+=== Unit Tests: SHA-256 (Phase 2) ===
+[Test] Running test_sha256_nist_vectors...
+  Passed: All official NIST test vectors verified.
+[Test] Running test_sha256_execution...
+  Passed: SHA-256 single-core throughput: 0 MB/s
+  Passed: SHA-256 multi-core throughput: 0 MB/s
+All SHA-256 tests PASSED.
+<end of output>
+Test time =   2.71 sec
+----------------------------------------------------------
+Test Passed.
+"TestSHA256" end time: Nov 26 17:00 WIB
+"TestSHA256" time elapsed: 00:00:02
+----------------------------------------------------------
+
+6/8 Testing: TestScheduler
+6/8 Test: TestScheduler
+Command: "/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU AI/build/test_scheduler"
+Directory: /Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU AI/build
+"TestScheduler" start time: Nov 26 17:00 WIB
+Output:
+----------------------------------------------------------
+=== Unit Tests: Scheduler & Pipeline (Phase 3) ===
+[Test] Running test_benchmark_config...
+  Passed: Config presets and duration formulas verified.
+[Test] Running test_full_pipeline_fast...
+  Passed: Pipeline executed Sieve (1.95536 / 2.08629 iter/s), Matrix (3.77265 / 6.06492 GFLOPS), SHA-256 (0 / 0 MB/s).
+[Test] Running test_pipeline_cancellation...
+  Passed: Pipeline cancellation cleanly stopped scheduler.
+All Scheduler tests PASSED.
+<end of output>
+Test time =  12.67 sec
+----------------------------------------------------------
+Test Passed.
+"TestScheduler" end time: Nov 26 17:01 WIB
+"TestScheduler" time elapsed: 00:00:12
+----------------------------------------------------------
+
+7/8 Testing: TestMonitoringAndStorage
+7/8 Test: TestMonitoringAndStorage
+Command: "/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU AI/build/test_monitoring_and_storage"
+Directory: /Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU AI/build
+"TestMonitoringAndStorage" start time: Nov 26 17:01 WIB
+Output:
+----------------------------------------------------------
+=== Unit Tests: Monitoring & Storage (Phase 5) ===
+[Test] Running test_system_monitor...
+  Passed: CPU usage sampled = 20.6612%
+  Passed: Temperature source = Unavailable
+[Test] Running test_json_and_csv_export...
+  Passed: JSON and CSV export verified.
+[Test] Running test_result_storage_history...
+  Passed: ResultStorage save, load, retention, and clear verified.
+All Monitoring & Storage tests PASSED.
+<end of output>
+Test time =   0.87 sec
+----------------------------------------------------------
+Test Passed.
+"TestMonitoringAndStorage" end time: Nov 26 17:01 WIB
+"TestMonitoringAndStorage" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/8 Testing: TestUI
+8/8 Test: TestUI
+Command: "/Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU AI/build/test_ui"
+Directory: /Users/hantungoprek/PROJECT APP PLUS AI/OPENTRACE CPU AI/build
+"TestUI" start time: Nov 26 17:01 WIB
+Output:
+----------------------------------------------------------
+=== Unit Tests: Desktop UI (Phase 4) ===
+  Passed: ThemeManager Dark/Light/System applied without errors.
+qt.qpa.fonts: Populating font family aliases took 195 ms. Replace uses of missing font family "Sans Serif" with one that exists to avoid this cost. 
+  Passed: MainWindow initialized (min 1280x720).
+  Passed: ResultsWidget and HistoryWidget populated cleanly.
+All Desktop UI tests PASSED.
+<end of output>
+Test time =   1.34 sec
+----------------------------------------------------------
+Test Passed.
+"TestUI" end time: Nov 26 17:01 WIB
+"TestUI" time elapsed: 00:00:01
+----------------------------------------------------------
+
+End testing: Nov 26 17:01 WIB

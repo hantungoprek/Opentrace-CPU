@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/benchmark/benchmark_result.cpp.o"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/benchmark/benchmark_result.cpp.o.d"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/benchmark/benchmark_runner.cpp.o"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/benchmark/benchmark_runner.cpp.o.d"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/benchmark/benchmark_timer.cpp.o"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/benchmark/benchmark_timer.cpp.o.d"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/monitoring/system_monitor.cpp.o"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/monitoring/system_monitor.cpp.o.d"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/storage/csv_export.cpp.o"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/storage/csv_export.cpp.o.d"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/storage/json_export.cpp.o"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/storage/json_export.cpp.o.d"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/storage/result_storage.cpp.o"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/storage/result_storage.cpp.o.d"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/system/cpu_features.cpp.o"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/system/cpu_features.cpp.o.d"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/system/cpu_info.cpp.o"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/system/cpu_info.cpp.o.d"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/system/memory_info.cpp.o"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/system/memory_info.cpp.o.d"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/system/os_info.cpp.o"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/system/os_info.cpp.o.d"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/threading/worker_manager.cpp.o"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/threading/worker_manager.cpp.o.d"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/workloads/matrix/matrix_workload.cpp.o"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/workloads/matrix/matrix_workload.cpp.o.d"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/workloads/sha256/sha256.cpp.o"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/workloads/sha256/sha256.cpp.o.d"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/workloads/sha256/sha256_workload.cpp.o"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/workloads/sha256/sha256_workload.cpp.o.d"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/workloads/sieve/sieve_workload.cpp.o"
+  "CMakeFiles/cpu_benchmark_core.dir/src/core/workloads/sieve/sieve_workload.cpp.o.d"
+  "libcpu_benchmark_core.a"
+  "libcpu_benchmark_core.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/cpu_benchmark_core.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
