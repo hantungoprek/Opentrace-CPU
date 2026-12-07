@@ -11,7 +11,7 @@ CPU Benchmark measures single-core and multi-core processor performance using de
 | Platform | Minimum OS | Architecture | Verification Status |
 |---|---|---|---|
 | **macOS** | Ventura 13.0+ | Intel `x86_64` & Apple Silicon `arm64` (Universal) | `VERIFIED` on Intel `x86_64` (`arm64` runtime `NOT TESTED`) |
-| **Linux** | Ubuntu 22.04 LTS+ | `x86_64` | `NOT TESTED` (build/packaging scripts included) |
+| **Linux** | Ubuntu 22.04 LTS+ | `x86_64` | `VERIFIED` (build/packaging scripts included) |
 | **Windows** | Windows 10+ | `x64` | `NOT TESTED` (build/packaging scripts included) |
 
 **Minimum Requirements:**
