@@ -81,6 +81,9 @@ ctest --test-dir build --output-on-failure
 
 Licensed under the [MIT License](LICENSE).
 
+## Catatan Pengembangan
+100 persen dibuat pakai AI, tidak 100 persen sempurna, banyak revisinya ini.
+
 ## Disclaimer
 
 This application measures synthetic CPU workloads. Results do not represent all real-world CPU performance and are affected by hardware, cooling, power policy, OS, compiler, background tasks, and workload implementation.
