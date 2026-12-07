@@ -1,4 +1,4 @@
-# CPU Benchmark v1.0.0
+# Opentrace CPU v1.0.0
 
 A standardized, offline-first, desktop-only CPU benchmark application built with C++20 and Qt 6 Widgets for macOS, Linux, and Windows.
 
