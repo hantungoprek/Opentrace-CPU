@@ -82,7 +82,7 @@ ctest --test-dir build --output-on-failure
 Licensed under the [MIT License](LICENSE).
 
 ## Catatan Pengembangan
-100 persen dibuat pakai AI, tidak 100 persen sempurna, banyak revisinya ini.
+100 persen dibuat pakai AI, tidak 100 persen sempurna, banyak revisinya ini :D
 
 ## Disclaimer
 
